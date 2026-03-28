@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Tic Tac Toe</h1>
+
+<!-- MODE BUTTONS ABOVE -->
+<div class="controls">
+  <button class="btn-pvp" onclick="setMode('pvp')">Two Players</button>
+  <button class="btn-ai" onclick="setMode('ai')">Vs Computer</button>
+</div>
+
+<div id="status" class="status"></div>
+
+<!-- GAME BOARD -->
+<div class="board">
+  <div class="cell" onclick="makeMove(0)"></div>
+  <div class="cell" onclick="makeMove(1)"></div>
+  <div class="cell" onclick="makeMove(2)"></div>
+  <div class="cell" onclick="makeMove(3)"></div>
+  <div class="cell" onclick="makeMove(4)"></div>
+  <div class="cell" onclick="makeMove(5)"></div>
+  <div class="cell" onclick="makeMove(6)"></div>
+  <div class="cell" onclick="makeMove(7)"></div>
+  <div class="cell" onclick="makeMove(8)"></div>
+</div>
+
+<button class="restart" onclick="resetGame()">Restart</button>
+
+<script src="script.js"></script>
+</body>
+</html>

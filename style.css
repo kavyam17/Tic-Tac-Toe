@@ -1,0 +1,100 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(135deg, #b5e7e7, #b5e5e0);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: "Segoe UI", sans-serif;
+}
+
+h1 {
+  color: #0a0000;
+  margin-bottom: 15px;
+  text-shadow: 1px 1px 5px rgba(0,0,0,0.3);
+}
+
+.status {
+  min-height: 24px;
+  margin: 12px 0;
+  font-size: 25px;
+  font-weight: 600;
+  color: #ff0173;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+}
+
+/* RESULT COLORS */
+.status.win { color: #047c36; }
+.status.draw { color: #fac905; }
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  gap: 8px;
+  background: #2e01c3; /* board color */
+  padding: 8px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+.cell {
+  width: 100px;
+  height: 100px;
+  background: #cadeec; /* cell color */
+  border-radius: 10px;
+  font-size: 42px;
+  font-weight: bold;
+  color: #2d3436;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.cell:hover {
+  background: #eeb8b8;
+  transform: scale(1.05);
+}
+
+/* MODE BUTTONS ABOVE */
+.controls {
+  margin-bottom: 10px;
+}
+
+button {
+  border: none;
+  padding: 10px 20px;
+  margin: 6px;
+  border-radius: 10px;
+  font-size: 17px;
+  cursor: pointer;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+button:hover {
+  transform: scale(0.8);
+  opacity: 2;
+}
+
+.btn-pvp {
+  background: #02a484;
+  color: white;
+}
+
+.btn-ai {
+  background: #6c5ce7;
+  color: white;
+}
+
+/* RESTART BUTTON */
+.restart {
+  background: #e92c2c;
+  color: white;
+  margin-top: 12px;
+}
